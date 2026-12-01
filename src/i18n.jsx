@@ -5,7 +5,7 @@ export const languages = ['es', 'en'];
 const dict = {
   es: {
     title: 'Veloz — Tu mundo conectado, más cerca.',
-    description: 'Veloz: venta y reparación de celulares, audífonos, cargadores y accesorios. Tu mundo conectado, más cerca.',
+    description: 'Celulares, accesorios y reparación. Te asesoramos por WhatsApp.',
     skip: 'Saltar al contenido',
     logoHome: 'Veloz, inicio',
     navMain: 'Navegación principal', navMobile: 'Navegación móvil', menuOpen: 'Abrir menú', menuClose: 'Cerrar menú',
@@ -51,7 +51,7 @@ const dict = {
   },
   en: {
     title: 'Veloz — Your connected world, closer.',
-    description: 'Veloz: sales and repair of phones, headphones, chargers and accessories. Find your next device and give your current one a new life.',
+    description: 'Phones, accessories and repair. Get advice on WhatsApp.',
     skip: 'Skip to content',
     logoHome: 'Veloz, home',
     navMain: 'Main navigation', navMobile: 'Mobile navigation', menuOpen: 'Open menu', menuClose: 'Close menu',
